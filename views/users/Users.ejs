@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (optional but nice) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+    .profile-card {
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .profile-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: white;
+    }
+    .profile-avatar {
+      font-size: 5rem;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .profile-body {
+      background: white;
+      padding: 2rem 1.5rem;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .info-item:last-child {
+      border-bottom: none;
+    }
+    .info-icon {
+      width: 40px;
+      height: 40px;
+      background: #f8f9fa;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+      color: #667eea;
+    }
+    .info-content {
+      flex: 1;
+    }
+    .info-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #6c757d;
+      margin-bottom: 0.25rem;
+    }
+    .info-value {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #212529;
+      margin-bottom: 0;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" style="max-width: 500px;">
+    <div class="card profile-card">
+      <!-- decorative header with avatar placeholder -->
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <i class="bi bi-person-circle"></i>
+        </div>
+        <h3 class="h4 mb-0"><%= users.name %></h3>
+        <p class="text-white-50 mb-0">Member</p>
+      </div>
+
+      <!-- user details body -->
+      <div class="profile-body">
+        <!-- email -->
+        <div class="info-item">
+          <div class="info-icon">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+          <div class="info-content">
+            <div class="info-label">Email address</div>
+            <div class="info-value"><%= users.email %></div>
+          </div>
+        </div>
+
+        <!-- phone -->
+        <div class="info-item">
+          <div class="info-icon">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+          <div class="info-content">
+            <div class="info-label">Phone number</div>
+            <div class="info-value"><%= users.phone %></div>
+          </div>
+        </div>
+
+        <!-- you could easily add more fields here if needed -->
+      </div>
+
+      <!-- optional footer with action (e.g., edit button) -->
+      <div class="card-footer bg-white border-0 text-center pb-4 pt-0">
+        <a href="#" class="btn btn-outline-primary rounded-pill px-4">
+          <i class="bi bi-pencil-square me-2"></i>Edit profile
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS (optional for toggles etc., but not needed here) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
